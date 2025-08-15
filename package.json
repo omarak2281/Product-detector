@@ -1,0 +1,13 @@
+{
+  "name": "product-detector-monorepo",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "dependencies": {
+    "cloudinary": "^1.41.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30"
+  }
+}

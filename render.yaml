@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: productshot-studio-api
+    env: python
+    plan: free
+    buildCommand: |
+      cd backend
+      pip install -r requirements.txt
+    startCommand: |
+      cd backend
+      uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      # Set the following in Render Dashboard -> Environment
+      - key: CLOUDINARY_CLOUD_NAME
+        value: REPLACE_IN_RENDER_DASHBOARD
+      - key: CLOUDINARY_API_KEY
+        value: REPLACE_IN_RENDER_DASHBOARD
+      - key: CLOUDINARY_API_SECRET
+        value: REPLACE_IN_RENDER_DASHBOARD
+      - key: FRONTEND_ORIGIN
+        value: https://your-netlify-site.netlify.app
+      - key: DATABASE_URL
+        value: sqlite:///./productshot.db
+    healthCheckPath: /health
+    autoDeploy: true

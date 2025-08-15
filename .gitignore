@@ -1,0 +1,85 @@
+# === Global OS / Editor ===
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.orig
+*.tmp
+*.log
+
+# VSCode / IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# === Node / Frontend (Vite/React/TypeScript) ===
+node_modules/
+**/node_modules/
+# Vite / bundlers
+frontend/dist/
+frontend/.vite/
+.vite/
+# TypeScript
+*.tsbuildinfo
+# Tests / coverage
+coverage/
+
+# Env files (do not commit secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+frontend/.env
+**/.env
+**/.env.*
+
+# Package managers
+pnpm-lock.yaml
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Netlify
+.netlify/
+# Keep source in netlify/functions/, ignore build artifacts if any
+netlify/functions/**/*.map
+
+# === Python / Backend ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*.so
+.mypy_cache/
+.pytest_cache/
+.coverage*
+.tox/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# Local databases / caches
+*.db
+*.sqlite3
+
+# Generated media and outputs
+backend/static/generated_backgrounds/
+backend/static/outputs/
+# Keep seeds and templates tracked
+# (templates_seed/ should remain tracked)
+
+# Docker (optional)
+*.pid
+
+# Render / deployment
+# Keep config files tracked (e.g., render.yaml, netlify.toml)
+
+# Misc
+*.bak
+*.cache/
+*.cloudinary
+
